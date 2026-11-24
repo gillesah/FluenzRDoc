@@ -2537,6 +2537,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://docs.fluenzr.co/docs/inbox/tri-automatique-ia</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/inbox/tri-automatique-ia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/inbox/automatic-ai-triage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docs.fluenzr.co/docs/inbox/tri-automatique-ia"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docs.fluenzr.co/en/docs/inbox/automatic-ai-triage</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/inbox/tri-automatique-ia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/inbox/automatic-ai-triage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docs.fluenzr.co/docs/inbox/tri-automatique-ia"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://docs.fluenzr.co/es/docs/inbox</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/inbox"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/inbox"/>
