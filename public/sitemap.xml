@@ -1530,6 +1530,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://docs.fluenzr.co/docs/contacts/instagram</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/contacts/instagram"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/contacts/instagram"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docs.fluenzr.co/docs/contacts/instagram"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://docs.fluenzr.co/en/docs/contacts/instagram</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/contacts/instagram"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/contacts/instagram"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://docs.fluenzr.co/docs/contacts/instagram"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://docs.fluenzr.co/docs/contacts/pipeline</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://docs.fluenzr.co/docs/contacts/pipeline"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://docs.fluenzr.co/en/docs/contacts/pipeline"/>
